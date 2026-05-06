@@ -1,13 +1,14 @@
 {
   "name": "semana-02",
   "version": "1.0.0",
-  "description": "Laboratorio de Guiller Breyneer",
-  "main": "index.js",
+  "description": "",
+  "main": "server.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
-  "author": "Guiller Breyneer Rojas Juño",
+  "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
